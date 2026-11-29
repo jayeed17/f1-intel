@@ -1,3 +1,7 @@
 year,gp,model,stage,reason,noted_at
 2026,United States Grand Prix,race_v1,post_quali,quali ended and the race started before a prediction was ever logged (pipeline failure) -- not backfilled,2026-11-06T08:48:03.220565+00:00
 2026,United States Grand Prix,race_v2,post_quali,Qualifying ended and the race started before a post_quali prediction was ever logged (pipeline failure) -- not backfilled,2026-11-06T08:48:04.884116+00:00
+2026,Qatar Grand Prix,quali,post_practice,Practice 2/Practice 3 ended and the race started before a post_practice prediction was ever logged (pipeline failure) -- not backfilled,2026-11-29T16:06:39.895132+00:00
+2026,Qatar Grand Prix,race_v2,post_practice,Practice 2/Practice 3 ended and the race started before a post_practice prediction was ever logged (pipeline failure) -- not backfilled,2026-11-29T16:06:39.896852+00:00
+2026,Qatar Grand Prix,race_v1,post_quali,quali ended and the race started before a prediction was ever logged (pipeline failure) -- not backfilled,2026-11-29T16:06:41.215268+00:00
+2026,Qatar Grand Prix,race_v2,post_quali,Qualifying ended and the race started before a post_quali prediction was ever logged (pipeline failure) -- not backfilled,2026-11-29T16:06:42.573836+00:00
