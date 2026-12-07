@@ -5,7 +5,7 @@ year,gp,model,stage,reason,noted_at
 2026,Qatar Grand Prix,race_v2,post_practice,Practice 2/Practice 3 ended and the race started before a post_practice prediction was ever logged (pipeline failure) -- not backfilled,2026-11-30T03:35:13.012794+00:00
 2026,Qatar Grand Prix,race_v1,post_quali,quali ended and the race started before a prediction was ever logged (pipeline failure) -- not backfilled,2026-11-30T03:35:14.762210+00:00
 2026,Qatar Grand Prix,race_v2,post_quali,Qualifying ended and the race started before a post_quali prediction was ever logged (pipeline failure) -- not backfilled,2026-11-30T03:35:16.471314+00:00
-2026,Abu Dhabi Grand Prix,quali,post_practice,Practice 2/Practice 3 ended and the race started before a post_practice prediction was ever logged (pipeline failure) -- not backfilled,2026-12-06T22:57:32.246652+00:00
-2026,Abu Dhabi Grand Prix,race_v2,post_practice,Practice 2/Practice 3 ended and the race started before a post_practice prediction was ever logged (pipeline failure) -- not backfilled,2026-12-06T22:57:32.252022+00:00
-2026,Abu Dhabi Grand Prix,race_v1,post_quali,quali ended and the race started before a prediction was ever logged (pipeline failure) -- not backfilled,2026-12-06T22:57:34.461630+00:00
-2026,Abu Dhabi Grand Prix,race_v2,post_quali,Qualifying ended and the race started before a post_quali prediction was ever logged (pipeline failure) -- not backfilled,2026-12-06T22:57:36.620262+00:00
+2026,Abu Dhabi Grand Prix,quali,post_practice,Practice 2/Practice 3 ended and the race started before a post_practice prediction was ever logged (pipeline failure) -- not backfilled,2026-12-07T03:48:59.857128+00:00
+2026,Abu Dhabi Grand Prix,race_v2,post_practice,Practice 2/Practice 3 ended and the race started before a post_practice prediction was ever logged (pipeline failure) -- not backfilled,2026-12-07T03:48:59.859546+00:00
+2026,Abu Dhabi Grand Prix,race_v1,post_quali,quali ended and the race started before a prediction was ever logged (pipeline failure) -- not backfilled,2026-12-07T03:49:01.598230+00:00
+2026,Abu Dhabi Grand Prix,race_v2,post_quali,Qualifying ended and the race started before a post_quali prediction was ever logged (pipeline failure) -- not backfilled,2026-12-07T03:49:03.341265+00:00
